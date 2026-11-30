@@ -8,12 +8,15 @@ using UnityEngine.UI;
 // 1 = Rock, 2 = Paper, 3 = Scissors, 4 = Unknown ("?")
 public class GameController : MonoBehaviour
 {
-    Image imgYou;       // your selected image (rock, paper, scissor)
-    Image imgCom;       // computer selected image (rock, paper, scissor)
 
-    Text txtYou;        // the score you win
-    Text txtCom;        // the score computer win
-    Text txtResult;     // the result
+
+    [SerializeField] Image imageYou;
+    [SerializeField] Image imgYou;       // your selected image (rock, paper, scissor)
+    [SerializeField] Image imgCom;       // computer selected image (rock, paper, scissor)
+    [SerializeField] Text txtYou;        // the score you win
+    [SerializeField] Text txtCom;        // the score computer win
+    [SerializeField] Text txtResult;     // the result
+
 
     int cntYou = 0;     // number you win
     int cntCom = 0;     // number computer win

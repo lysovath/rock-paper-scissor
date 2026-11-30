@@ -16,5 +16,7 @@ public class ButtonController : MonoBehaviour
     public void OnButtonClick(GameObject gameObject)
     {
         Debug.Log(gameObject.name + " clicked " );
+
+    
     }
 }
